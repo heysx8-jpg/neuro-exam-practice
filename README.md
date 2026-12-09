@@ -30,6 +30,12 @@ The questions come from the revision kit (`exam-prep/10-question-bank/items/*.js
 ```
 python -I -X utf8 exam-prep/tools/assemble.py
 python -I -X utf8 exam-prep/tools/build_site.py
+cd exam-site
+git add -A
+git commit -m "Update questions"
+git push
 ```
+
+**Live site:** <https://heysx8-jpg.github.io/neuro-exam-practice/> (GitHub Pages, `main` branch, root). It updates about a minute after each push.
 
 The site has no build step or dependencies: `index.html`, `style.css`, `app.js` and `data.js`.
